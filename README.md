@@ -45,3 +45,7 @@ Code written by [Claude](https://claude.ai) (Anthropic). Idea and direction by d
 Worked out with the help of the [Fallout 4](https://github.com/momusdigital/f4_decomp) and
 [New Vegas](https://github.com/momusdigital/fnv_decomp) decompilation projects. Contains no game files.
 Not affiliated with or endorsed by Bethesda.
+
+## Licence
+
+Open source under the [MIT licence](LICENSE).
