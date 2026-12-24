@@ -40,7 +40,7 @@ anything, and does nothing if it does not match.
 
 ## Credits
 
-Code written by [Claude](https://claude.ai) (Anthropic). Idea and direction by [CP-6PO](https://github.com/CP-6PO).
+Code written by [Claude](https://claude.ai) (Anthropic). Idea and direction by darkfire14.
 
 Worked out with the help of the [Fallout 4](https://github.com/momusdigital/f4_decomp) and
 [New Vegas](https://github.com/momusdigital/fnv_decomp) decompilation projects. Contains no game files.
