@@ -1,0 +1,183 @@
+{
+	"modName": "PowerArmorVoice",
+	"displayName": "Power Armor Voice",
+	"description": "Fallout 4's power armor helmet voice effect",
+	"saveFile": "../NVSE/Plugins/PowerArmorVoice.ini",
+	"minMCMVersion": 1.0,
+	"minModVersion": 1.0,
+	"requirements": [
+		{
+			"type": "file",
+			"file": "NVSE/Plugins/PowerArmorVoice.dll"
+		}
+	],
+	"submenus": {
+		"1": {
+			"listTitle": "Voice Effect",
+			"pageTitle": "Voice Effect",
+			"columns": 1,
+			"enable": 1,
+			"options": {
+				"1": {
+					"title": "Power Armor Voice",
+					"type": 4,
+					"enable": 1,
+					"mouse": "Off brings back the game's own helmet voices. Turning it back on needs a restart if the game was started with it off.",
+					"vars": [
+						{
+							"configINI": "General:bEnabled",
+							"default": 1
+						}
+					]
+				},
+				"2": {
+					"title": "Overdrive",
+					"type": 0,
+					"enable": 1
+				},
+				"3": {
+					"title": "Input Gain",
+					"type": 2.5,
+					"enable": 1,
+					"mouse": "Raise it for more distortion. In Fallout 4 it barely distorts at all.",
+					"vars": [
+						{
+							"configINI": "Overdrive:fInputGainDB",
+							"default": -16.5
+						}
+					],
+					"scale": {
+						"valueDecimal": 1,
+						"valueIncrement": 0.5,
+						"valueMin": -40,
+						"valueMax": 20,
+						"suffix": " dB"
+					},
+					"suffix": " dB"
+				},
+				"4": {
+					"title": "Output Gain",
+					"type": 2.5,
+					"enable": 1,
+					"mouse": "Loudness after the overdrive.",
+					"vars": [
+						{
+							"configINI": "Overdrive:fOutputGainDB",
+							"default": 2
+						}
+					],
+					"scale": {
+						"valueDecimal": 1,
+						"valueIncrement": 0.5,
+						"valueMin": -20,
+						"valueMax": 20,
+						"suffix": " dB"
+					},
+					"suffix": " dB"
+				},
+				"5": {
+					"title": "High Threshold",
+					"type": 2.5,
+					"enable": 1,
+					"mouse": "Has to be higher than the low threshold, or Fallout 4's settings are used instead.",
+					"vars": [
+						{
+							"configINI": "Overdrive:fHighThresholdDB",
+							"default": -1
+						}
+					],
+					"scale": {
+						"valueDecimal": 1,
+						"valueIncrement": 0.5,
+						"valueMin": -30,
+						"valueMax": 0,
+						"suffix": " dB"
+					},
+					"suffix": " dB"
+				},
+				"6": {
+					"title": "Low Threshold",
+					"type": 2.5,
+					"enable": 1,
+					"mouse": "Has to be lower than the high threshold, or Fallout 4's settings are used instead.",
+					"vars": [
+						{
+							"configINI": "Overdrive:fLowThresholdDB",
+							"default": -17
+						}
+					],
+					"scale": {
+						"valueDecimal": 1,
+						"valueIncrement": 0.5,
+						"valueMin": -60,
+						"valueMax": -0.5,
+						"suffix": " dB"
+					},
+					"suffix": " dB"
+				},
+				"7": {
+					"title": "Filter",
+					"type": 0,
+					"enable": 1
+				},
+				"8": {
+					"title": "Type",
+					"type": 1,
+					"enable": 1,
+					"mouse": "Fallout 4 uses high-pass, which takes out the low part of the voice.",
+					"vars": [
+						{
+							"configINI": "Filter:iMode",
+							"default": 0
+						}
+					],
+					"strings": [
+						"High-pass",
+						"Low-pass",
+						"Band-pass",
+						"Notch"
+					]
+				},
+				"9": {
+					"title": "Frequency",
+					"type": 2,
+					"enable": 1,
+					"mouse": "Where the filter works. Fallout 4 uses 1000 Hz.",
+					"vars": [
+						{
+							"configINI": "Filter:fFrequency",
+							"default": 1000
+						}
+					],
+					"scale": {
+						"valueDecimal": 0,
+						"valueIncrement": 10,
+						"valueMin": 20,
+						"valueMax": 3500,
+						"suffix": " Hz"
+					},
+					"suffix": " Hz"
+				},
+				"10": {
+					"title": "Sharpness (Q)",
+					"type": 2.5,
+					"enable": 1,
+					"mouse": "Higher rings more at that frequency. Fallout 4 uses 1.8.",
+					"vars": [
+						{
+							"configINI": "Filter:fQ",
+							"default": 1.8
+						}
+					],
+					"scale": {
+						"valueDecimal": 1,
+						"valueIncrement": 0.1,
+						"valueMin": 0.5,
+						"valueMax": 20
+					}
+				}
+			},
+			"active": 1
+		}
+	}
+}
